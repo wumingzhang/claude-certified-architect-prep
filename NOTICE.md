@@ -33,4 +33,4 @@ This project provides educational assistance only. It does not guarantee exam el
 
 ## Concerns and removal requests
 
-Rights holders or program administrators may email [notice@zhang.se](mailto:notice@zhang.se) to report a naming, attribution, confidentiality, or intellectual-property concern. This contact route does not depend on GitHub private vulnerability reporting. See [SECURITY.md](SECURITY.md) for safe reporting instructions and the post-publication private-reporting control. Good-faith concerns will be reviewed promptly, and disputed material may be disabled while the concern is investigated.
+Rights holders or program administrators may email [notice@zhang.se](mailto:notice@zhang.se) to report a naming, attribution, confidentiality, or intellectual-property concern. This contact route does not depend on GitHub private vulnerability reporting. See [SECURITY.md](SECURITY.md) for safe reporting instructions and alternative private reporting channels. Good-faith concerns will be reviewed promptly, and disputed material may be disabled while the concern is investigated.

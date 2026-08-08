@@ -8,6 +8,6 @@ Do not place confidential exam material, personal data, credentials, or sensitiv
 
 ## GitHub private vulnerability reporting
 
-Immediately after the repository becomes public, the maintainer must enable and verify GitHub private vulnerability reporting. Once enabled, reporters may alternatively use **Security → Report a vulnerability**. Email remains the fallback if that feature is unavailable.
+Where available, reporters may also use **Security → Report a vulnerability** on this repository. Email remains the primary route and the fallback if that feature is unavailable.
 
 Good-faith concerns will be reviewed promptly, and disputed material may be disabled while the concern is investigated.
