@@ -3,7 +3,7 @@ name: claude-certified-architect-prep
 description: Use when preparing for CCAR-P through adaptive diagnosis, original scenario practice, concise remediation, cross-AI consolidation, or readiness review. Do not use for generic Claude help.
 license: MIT
 metadata:
-  version: "0.1.8"
+  version: "0.1.9"
   standard: "Agent Skills"
   blueprint: "CCAR-P v1.0"
   blueprint_effective: "July 2026"

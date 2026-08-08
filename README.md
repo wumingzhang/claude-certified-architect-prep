@@ -6,7 +6,7 @@ The skill diagnoses objective-level weaknesses, asks one original scenario at a 
 
 ## Status and disclaimer
 
-Version 0.1.8 — experimental. Blueprint: CCAR-P v1.0; effective July 2026; last verified 2026-08-07.
+Version 0.1.9 — experimental. Blueprint: CCAR-P v1.0; effective July 2026; last verified 2026-08-07.
 
 Runtime evidence is derived from the [cross-agent matrix](tests/behavior-cases.md):
 
@@ -53,27 +53,79 @@ The canonical package is the complete repository directory.
 
 Client discovery paths can change; consult the current client documentation when packaging a release.
 
-## Start
+## How to use
 
-Copy the learner-state template into your study workspace:
+Optionally copy the learner-state template into your study workspace so progress survives across sessions:
 
 ```bash
 cp templates/learner-state.md learner-state.md
 ```
 
-Then ask:
+Use the skill name in natural language; clients that support explicit skill commands may use their native invocation syntax instead.
+
+### Start with a diagnostic
 
 ```text
-Use claude-certified-architect-prep. Start my diagnostic.
+Use claude-certified-architect-prep. Start my diagnostic and ask one question at a time.
 ```
 
-For practice on another AI, finish with:
+### Run a quiz
+
+```text
+Use claude-certified-architect-prep. Run a 10-item quiz using the default format mix. Ask one question at a time and wait for my answer before grading.
+```
+
+### Learn a topic before practicing
+
+```text
+Use claude-certified-architect-prep. Help me learn the topic RAG for CCAR-P. Give me a compact explanation, then test me with one original scenario at a time.
+```
+
+Replace `RAG` with another topic or public objective, such as tool design, context engineering, evaluation, security, cost, or stakeholder discovery.
+
+### Focus on a weak area
+
+```text
+Use claude-certified-architect-prep. Focus today on my weakest context-engineering objectives. Teach only the gaps revealed by my answers.
+```
+
+### Try a correct/incorrect matrix
+
+```text
+Use claude-certified-architect-prep. Give me a RAG question with three proposed approaches. I will mark each one Correct or Incorrect.
+```
+
+### Review readiness
+
+```text
+Use claude-certified-architect-prep. Review my readiness by domain, identify unstable or weak objectives, and recommend the next three objectives. Do not give me a pass probability.
+```
+
+### Consolidate notes from another AI
+
+```text
+Use claude-certified-architect-prep. Consolidate the attached study notes as non-evidence unless they contain a complete gradable learner attempt. Flag unsupported or volatile claims.
+```
+
+### Move practice between assistants with a handoff
+
+At the end of a session, ask:
 
 ```text
 Export this session using templates/ai-handoff.md.
 ```
 
-Place or paste that handoff into your primary workspace and request explicit consolidation.
+Place or paste that handoff into the next workspace and ask:
+
+```text
+Use claude-certified-architect-prep. Consolidate this handoff, preserve its provenance, and continue with the next question.
+```
+
+### Stop cleanly
+
+```text
+Stop. Give me only the next objective and a compact status summary.
+```
 
 ## Integrity
 

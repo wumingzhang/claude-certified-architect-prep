@@ -196,6 +196,14 @@ class PackageContractTests(unittest.TestCase):
         self.assertRegex(rubric, r"(?is)evaluat.*each statement.*independent")
         self.assertIn("correct/incorrect matrix", behavior)
 
+    def test_readme_documents_common_usage_prompts(self) -> None:
+        readme = self.read("README.md").lower()
+        self.assertIn("## how to use", readme)
+        self.assertRegex(readme, r"(?is)quiz.*one.*(?:question|item).*time")
+        self.assertRegex(readme, r"(?is)learn.*topic.*compact explanation")
+        self.assertRegex(readme, r"(?is)rag.*correct.*incorrect")
+        self.assertRegex(readme, r"(?is)readiness.*consolidat.*handoff")
+
 
 if __name__ == "__main__":
     unittest.main()

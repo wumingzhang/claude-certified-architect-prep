@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented here.
 
+## 0.1.9 — 2026-08-08
+
+- Added copy-paste usage examples for diagnostics, quizzes, topic learning, focused remediation, correct/incorrect matrices, readiness review, note consolidation, cross-AI handoffs, and stopping.
+
 ## 0.1.8 — 2026-08-08
 
 - Added three-statement correct/incorrect matrix questions for cases such as evaluating proposed RAG approaches.
