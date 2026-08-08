@@ -1,0 +1,12 @@
+# Personal learner data
+/learner-state.md
+/imports/
+/raw-imports/
+
+# Client-specific local installations
+.claude/
+.agents/
+
+# Generated files
+__pycache__/
+*.pyc
