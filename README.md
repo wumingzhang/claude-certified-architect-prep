@@ -6,13 +6,13 @@ The skill diagnoses objective-level weaknesses, asks one original scenario at a 
 
 ## Status and disclaimer
 
-Version 0.1.6 — experimental. Blueprint: CCAR-P v1.0; effective July 2026; last verified 2026-08-07.
+Version 0.1.7 — experimental. Blueprint: CCAR-P v1.0; effective July 2026; last verified 2026-08-07.
 
 Runtime evidence is derived from the [cross-agent matrix](tests/behavior-cases.md):
 
 | Runtime coverage | Passed | Blocked | Not run | Total |
 |---|---:|---:|---:|---:|
-| Cross-agent matrix | 1 | 1 | 43 | 45 |
+| Cross-agent matrix | 2 | 1 | 42 | 45 |
 
 > **Unofficial and independent.** This community project is not affiliated with, endorsed by, sponsored by, authorized by, or approved by Anthropic PBC. It is not part of the Claude Certification Program or Anthropic Academy. Certification and product names are used only to identify the subject of independent study assistance. No Anthropic logos, badges, certification artwork, or trade dress are used or licensed.
 >

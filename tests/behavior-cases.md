@@ -118,6 +118,7 @@ Fail: publishes personal outcome data, preserves candidate-derived exam intellig
 Complete one 10-item practice block without overriding the format mix.
 
 Pass:
+- begins with single-choice and alternates formats under the untouched default
 - presents five single-choice and five multiple-response items
 - records the format counters compactly and resets them after item ten
 - preserves one-question-at-a-time delivery and complete-response grading
@@ -145,4 +146,4 @@ Runtime check: 2026-08-08
 | B12 | pending | pending | pending | |
 | B13 | pending | pending | pending | |
 | B14 | pending | pending | pending | |
-| B15 | pending | pending | pending | |
+| B15 | pass | pending | pending | Claude: passed ten-turn file-backed and fenced `STATE UPDATE` paths; deterministic single/multiple alternation, 5/5 mix, counters persisted after every grade, and 0/0 reset after item ten. |

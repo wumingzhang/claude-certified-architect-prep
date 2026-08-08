@@ -81,6 +81,7 @@ Keep the complete grading response within 400 words unless depth is requested.
 
 - Target five single-choice and five multiple-response items in each completed 10-item practice block.
 - Choose the less-used format in the active block; when counts tie, alternate from the previous format.
+- Begin a block with single-choice when no previous format is recorded.
 - Reset both counters after the tenth graded item.
 - Count a multiple-response scenario as one item regardless of `Select N`.
 - Treat this 50/50 mix as a deliberate practice setting, not evidence about live exam composition.

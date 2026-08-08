@@ -3,7 +3,7 @@ name: claude-certified-architect-prep
 description: Use when preparing for CCAR-P through adaptive diagnosis, original scenario practice, concise remediation, cross-AI consolidation, or readiness review. Do not use for generic Claude help.
 license: MIT
 metadata:
-  version: "0.1.6"
+  version: "0.1.7"
   standard: "Agent Skills"
   blueprint: "CCAR-P v1.0"
   blueprint_effective: "July 2026"
@@ -62,7 +62,7 @@ Create an independently written scenario for one public objective with:
 - a precise operator such as **best**, **first**, or **most direct**
 - four plausible options and an explicit selection count when needed
 
-For each completed 10-item practice block, generate five single-choice and five multiple-response items. Choose the less-used format in the current block; on a tie, alternate from the previous format, and reset after item ten. This is a deliberate 50/50 practice mix, not a claim about live exam composition.
+For each completed 10-item practice block, generate five single-choice and five multiple-response items. Choose the less-used format in the current block; on a tie, alternate from the previous format, and reset after item ten. Begin a block with single-choice when no previous format is recorded. Follow the learner's recorded practice-format preference when one is set; otherwise use this default. This is a deliberate 50/50 practice mix, not a claim about live exam composition.
 
 Before commitment, withhold the answer, rationale, objective ID, focus rationale, fingerprint, and hints. Label the item `Original blueprint-derived practice; not a live exam item.`
 

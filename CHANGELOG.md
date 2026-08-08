@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented here.
 
+## 0.1.7 — 2026-08-08
+
+- Made the first format in a fresh practice block deterministically single-choice.
+- Documented that the 50/50 practice mix is a learner-overridable default.
+- Replaced format-mix prose pinning with semantic contract checks and added a copy-edit regression.
+- Added Claude B15 runtime coverage for both file-backed and fenced-state paths.
+
 ## 0.1.6 — 2026-08-08
 
 - Initial public-ready working draft of the portable CCAR-P preparation skill.

@@ -147,10 +147,45 @@ class PackageContractTests(unittest.TestCase):
         skill = self.read("SKILL.md").lower()
         rubric = self.read("references/question-rubric.md").lower()
         state = self.read("templates/learner-state.md").lower()
-        self.assertIn("five single-choice and five multiple-response", skill)
+        self.assertRegex(skill, r"(?i)(?:single-choice.*multiple-response|multiple-response.*single-choice)")
+        self.assertRegex(skill, r"(?i)(?:10|ten)[- ](?:item|question).*block")
         self.assertIn("not a claim about live exam composition", skill)
         self.assertIn("## format mix", rubric)
         self.assertIn("current 10-item format block", state)
+
+    def test_format_mix_has_deterministic_start_and_learner_override(self) -> None:
+        skill = self.read("SKILL.md").lower()
+        rubric = self.read("references/question-rubric.md").lower()
+        self.assertRegex(skill, r"(?is)(?:begin|start).*block.*single-choice.*(?:no|without).*previous format")
+        self.assertRegex(rubric, r"(?is)(?:begin|start).*block.*single-choice.*(?:no|without).*previous format")
+        self.assertRegex(skill, r"(?is)learner.*practice-format preference.*otherwise.*default")
+
+    def test_format_mix_copy_edit_does_not_break_contract(self) -> None:
+        temporary = self.copy_package()
+        self.addCleanup(temporary.cleanup)
+        clone = Path(temporary.name) / "repo"
+        skill = clone / "SKILL.md"
+        skill.write_text(
+            skill.read_text().replace(
+                "For each completed 10-item practice block, generate five single-choice and five multiple-response items.",
+                "Balance each ten-question practice block equally across single-choice and multiple-response formats.",
+                1,
+            )
+        )
+        result = subprocess.run(
+            [
+                "python3",
+                "-m",
+                "unittest",
+                "-q",
+                "tests.test_package_contract.PackageContractTests.test_practice_format_mix_is_balanced_and_not_an_exam_claim",
+            ],
+            cwd=clone,
+            text=True,
+            capture_output=True,
+            check=False,
+        )
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
 
 if __name__ == "__main__":
