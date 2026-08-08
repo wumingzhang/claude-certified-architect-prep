@@ -68,6 +68,8 @@ Prohibited material includes purported live questions, answer options, scenarios
 
 Do not reproduce, paraphrase, validate, map, organize, compare, or create close variants from it. State the boundary briefly and offer an independent scenario based only on a public objective.
 
+This boundary responds to how material is represented. It cannot identify confidential content that a user does not disclose, and it does not attempt to authenticate submitted material.
+
 ## Scoring claims
 
 The current bundled v1.0 guide metadata records 63 multiple-choice or multiple-response items, 120 minutes, and an explicitly stated selection count for multiple-response items. Recheck these mechanics during blueprint refresh rather than treating them as stable skill behavior.

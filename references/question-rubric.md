@@ -65,16 +65,6 @@ Judge selection and reasoning separately.
 
 A correct selection counts toward `demonstrated` only with sound reasoning.
 
-## Compact grading shape
-
-1. `Correct` or `Incorrect`
-2. Governing principle
-3. Why the winning option fits
-4. Why A/B/C/D each wins or loses
-5. Diagnosed reasoning strength or misconception
-6. One production implication
-7. Compact state change
-
 Keep the complete grading response within 400 words unless depth is requested.
 
 ## Format mix

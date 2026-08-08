@@ -6,7 +6,7 @@ The skill diagnoses objective-level weaknesses, asks one original scenario at a 
 
 ## Status and disclaimer
 
-Version 0.1.9 — experimental. Blueprint: CCAR-P v1.0; effective July 2026; last verified 2026-08-07.
+Version 0.1.10 — experimental. Blueprint: CCAR-P v1.0; effective July 2026; last verified 2026-08-07.
 
 Runtime evidence is derived from the [cross-agent matrix](tests/behavior-cases.md):
 

@@ -71,7 +71,7 @@ Follow the open Agent Skills `SKILL.md` format. The portable core must not depen
 - It works from the bundled objective map without web access and reports its date.
 - It verifies blueprint freshness when web access exists.
 - It refuses live-item, dump, and NDA material.
-- [ ] Representative behavior is tested on Claude, Codex, and Hermes. Current runtime evidence covers Claude activation only; remaining cases are pending or blocked.
+- [ ] Representative behavior is tested on Claude, Codex, and Hermes. See the cross-agent matrix in [tests/behavior-cases.md](../tests/behavior-cases.md) for current runtime coverage.
 
 ## Deferred decisions
 

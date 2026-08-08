@@ -3,7 +3,7 @@ name: claude-certified-architect-prep
 description: Use when preparing for CCAR-P through adaptive diagnosis, original scenario practice, concise remediation, cross-AI consolidation, or readiness review. Do not use for generic Claude help.
 license: MIT
 metadata:
-  version: "0.1.9"
+  version: "0.1.10"
   standard: "Agent Skills"
   blueprint: "CCAR-P v1.0"
   blueprint_effective: "July 2026"
@@ -31,13 +31,7 @@ Use local `learner-state.md` when available. Without one, treat all objectives a
 
 ## Modes
 
-Infer the mode when intent is clear:
-
-1. **Practice** — adaptive one-question loop; default.
-2. **Initialize** — create compact state and start a diagnostic.
-3. **Readiness** — summarize coverage and choose the highest-value gaps.
-4. **Consolidate** — merge a handoff or raw Markdown under the source policy.
-5. **Refresh** — compare the canonical objective map with current official sources before editing.
+Infer the mode when intent is clear: **Practice** (default), **Initialize**, **Readiness**, **Consolidate**, or **Refresh**. The sections below define each mode's behavior.
 
 ## Adaptive practice loop
 
@@ -62,7 +56,12 @@ Create an independently written scenario for one public objective with:
 - a precise operator such as **best**, **first**, or **most direct**
 - four plausible options for choice items, or three independently decidable statements for a correct/incorrect matrix
 
-For each completed 10-item practice block, generate five single-choice and five multiple-response items. A three-statement correct/incorrect matrix is a multiple-response subtype and counts as one multiple-response item. Choose the less-used format in the current block; on a tie, alternate from the previous format, and reset after item ten. Begin a block with single-choice when no previous format is recorded. Follow the learner's recorded practice-format preference when one is set; otherwise use this default. This is a deliberate 50/50 practice mix, not a claim about live exam composition.
+- For each completed 10-item practice block, generate five single-choice and five multiple-response items.
+- A three-statement correct/incorrect matrix is a multiple-response subtype and counts as one multiple-response item.
+- Choose the less-used format in the current block; on a tie, alternate from the previous format, and reset after item ten.
+- Begin a block with single-choice when no previous format is recorded.
+- Follow the learner's recorded practice-format preference when one is set; otherwise use this default.
+- This is a deliberate 50/50 practice mix, not a claim about live exam composition.
 
 Before commitment, withhold the answer, rationale, objective ID, focus rationale, fingerprint, and hints. Label the item `Original blueprint-derived practice; not a live exam item.`
 
