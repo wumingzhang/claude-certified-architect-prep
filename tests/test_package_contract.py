@@ -201,7 +201,7 @@ class PackageContractTests(unittest.TestCase):
         self.assertIn("## how to use", readme)
         self.assertRegex(readme, r"(?is)quiz.*one.*(?:question|item).*time")
         self.assertRegex(readme, r"(?is)learn.*topic.*compact explanation")
-        self.assertRegex(readme, r"(?is)rag.*correct.*incorrect")
+        self.assertRegex(readme, r"(?is)give me a rag question[^`]*mark each[^`]*correct[^`]*incorrect")
         self.assertRegex(readme, r"(?is)readiness.*consolidat.*handoff")
 
 
