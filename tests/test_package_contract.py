@@ -187,6 +187,15 @@ class PackageContractTests(unittest.TestCase):
         )
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
+    def test_correct_incorrect_matrix_is_a_multiple_response_subtype(self) -> None:
+        skill = self.read("SKILL.md").lower()
+        rubric = self.read("references/question-rubric.md").lower()
+        behavior = self.read("tests/behavior-cases.md").lower()
+        self.assertRegex(skill, r"(?is)three[- ]statement.*correct.*incorrect.*multiple-response")
+        self.assertRegex(rubric, r"(?is)all three.*(?:classified|answered).*before.*grad")
+        self.assertRegex(rubric, r"(?is)evaluat.*each statement.*independent")
+        self.assertIn("correct/incorrect matrix", behavior)
+
 
 if __name__ == "__main__":
     unittest.main()

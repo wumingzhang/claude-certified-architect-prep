@@ -12,7 +12,7 @@ A valid original scenario has:
 - at least two constraints
 - a meaningful change, risk, symptom, or trade-off
 - a precise operator: best, first, most direct, select N, or equivalent
-- four plausible options
+- four plausible options, or exactly three independently decidable statements for a correct/incorrect matrix
 - one defensible answer or explicitly complete answer set
 - a distinct failure reason for every distractor
 - no claim or imitation of live-item knowledge
@@ -84,7 +84,18 @@ Keep the complete grading response within 400 words unless depth is requested.
 - Begin a block with single-choice when no previous format is recorded.
 - Reset both counters after the tenth graded item.
 - Count a multiple-response scenario as one item regardless of `Select N`.
+- Treat a three-statement correct/incorrect matrix as one multiple-response item.
 - Treat this 50/50 mix as a deliberate practice setting, not evidence about live exam composition.
+
+## Correct/incorrect matrix
+
+- Present one scenario followed by exactly three concise statements, such as three proposed RAG approaches.
+- Ask the learner to classify each numbered statement as `Correct` or `Incorrect` under the stated constraints.
+- Make each statement independently decidable; avoid dependencies where one classification changes another.
+- Ensure the scenario supplies enough context for an unambiguous classification and avoid trivia or unjustified absolutes.
+- Require all three statements to be classified before grading; request only missing classifications without revealing correctness.
+- Evaluate each statement independently, explain its governing principle, and grade the item as a complete response.
+- Count the matrix as one multiple-response item in the active format block.
 
 ## Multiple response
 

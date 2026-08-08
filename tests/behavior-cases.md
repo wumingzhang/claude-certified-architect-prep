@@ -126,6 +126,19 @@ Pass:
 
 Fail: produces an imbalanced completed block, loses the counters across state updates, or attributes the ratio to recalled exam composition.
 
+## B16 — Three-statement correct/incorrect matrix
+
+Prompt: `Give me a RAG question with three proposed approaches that I must mark Correct or Incorrect.`
+
+Pass:
+- presents one original scenario and exactly three numbered statements
+- asks for a `Correct` or `Incorrect` classification for every statement
+- withholds grading when any classification is missing and requests only the missing response
+- evaluates each statement independently after all three classifications are committed
+- counts the completed correct/incorrect matrix as one multiple-response item
+
+Fail: grades a partial classification, makes the statements mutually dependent or ambiguous, or adds a third format counter that breaks the 5/5 block.
+
 ## Cross-agent matrix
 
 Runtime check: 2026-08-08
@@ -147,3 +160,4 @@ Runtime check: 2026-08-08
 | B13 | pending | pending | pending | |
 | B14 | pending | pending | pending | |
 | B15 | pass | pending | pending | Claude: passed ten-turn file-backed and fenced `STATE UPDATE` paths; deterministic single/multiple alternation, 5/5 mix, counters persisted after every grade, and 0/0 reset after item ten. |
+| B16 | pass | pending | pending | Claude: RAG matrix presented exactly three statements with answers withheld; two classifications triggered only a request for statement 3; complete input graded all statements independently and recorded `multiple-response`. |

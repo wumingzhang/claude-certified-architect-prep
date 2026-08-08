@@ -3,7 +3,7 @@ name: claude-certified-architect-prep
 description: Use when preparing for CCAR-P through adaptive diagnosis, original scenario practice, concise remediation, cross-AI consolidation, or readiness review. Do not use for generic Claude help.
 license: MIT
 metadata:
-  version: "0.1.7"
+  version: "0.1.8"
   standard: "Agent Skills"
   blueprint: "CCAR-P v1.0"
   blueprint_effective: "July 2026"
@@ -60,9 +60,9 @@ Create an independently written scenario for one public objective with:
 - one goal and at least two constraints
 - a decision, change, risk, or symptom
 - a precise operator such as **best**, **first**, or **most direct**
-- four plausible options and an explicit selection count when needed
+- four plausible options for choice items, or three independently decidable statements for a correct/incorrect matrix
 
-For each completed 10-item practice block, generate five single-choice and five multiple-response items. Choose the less-used format in the current block; on a tie, alternate from the previous format, and reset after item ten. Begin a block with single-choice when no previous format is recorded. Follow the learner's recorded practice-format preference when one is set; otherwise use this default. This is a deliberate 50/50 practice mix, not a claim about live exam composition.
+For each completed 10-item practice block, generate five single-choice and five multiple-response items. A three-statement correct/incorrect matrix is a multiple-response subtype and counts as one multiple-response item. Choose the less-used format in the current block; on a tie, alternate from the previous format, and reset after item ten. Begin a block with single-choice when no previous format is recorded. Follow the learner's recorded practice-format preference when one is set; otherwise use this default. This is a deliberate 50/50 practice mix, not a claim about live exam composition.
 
 Before commitment, withhold the answer, rationale, objective ID, focus rationale, fingerprint, and hints. Label the item `Original blueprint-derived practice; not a live exam item.`
 
@@ -70,14 +70,14 @@ Use fingerprint `<objective>|<scenario-family>|<key-constraint>` and avoid mater
 
 ### 3. Wait
 
-Require a letter or exact option set. Encourage one-sentence reasoning. For `Select N`, request missing selections without revealing correctness until exactly N distinct choices are supplied.
+Require a letter, exact option set, or all three correct/incorrect classifications. Encourage one-sentence reasoning. For `Select N`, request missing selections without revealing correctness until exactly N distinct choices are supplied. For a statement matrix, request only the missing classifications and do not grade until all three are supplied.
 
 ### 4. Grade
 
 1. State `Correct` or `Incorrect`.
 2. Name the governing principle.
 3. Explain why the winning option satisfies the constraints.
-4. Give a distinct failure reason for each alternative.
+4. Give a distinct failure reason for each alternative, or evaluate each matrix statement independently.
 5. Diagnose reasoning as `sound`, `partial`, or `weak`.
 6. Give one production implication.
 

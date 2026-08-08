@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented here.
 
+## 0.1.8 — 2026-08-08
+
+- Added three-statement correct/incorrect matrix questions for cases such as evaluating proposed RAG approaches.
+- Classified the matrix as a multiple-response subtype so the existing 5/5 practice block and state counters remain intact.
+- Added complete-response, independent-statement grading rules and behavior contract B16, runtime-tested on Claude.
+
 ## 0.1.7 — 2026-08-08
 
 - Made the first format in a fresh practice block deterministically single-choice.

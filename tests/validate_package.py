@@ -161,7 +161,7 @@ for domain, count in expected_by_domain.items():
     require(actual == count, f"D{domain} expected {count} objectives, found {actual}")
 
 behavior_case_count = len(re.findall(r"(?m)^## B\d+", behavior))
-require(behavior_case_count >= 15, "expected at least 15 behavioral cases")
+require(behavior_case_count >= 16, "expected at least 16 behavioral cases")
 
 if errors:
     print("FAIL")
