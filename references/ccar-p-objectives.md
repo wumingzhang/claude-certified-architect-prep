@@ -10,7 +10,7 @@
 - Official guide: Claude Certified Architect – Professional Exam Guide v1.0
 - Official certification page: https://anthropic-partners.skilljar.com/claude-certified-architect-professional-certification
 
-Independently written study labels derived from public, high-level guide topics. Not the official blueprint and not a substitute for the current guide; verify against the official guide before publishing a study plan. See `../NOTICE.md`.
+Independently written study labels derived from public, high-level guide topics. Not the official blueprint and not a substitute for the current guide; verify against the official guide before publishing a study plan. Certification names and objective identifiers remain subject to Anthropic's rights. See `../NOTICE.md`.
 
 ## D1 — Solution Design & Architecture — 17%
 

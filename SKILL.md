@@ -56,6 +56,8 @@ Create an independently written scenario for one public objective with:
 - a precise operator such as **best**, **first**, or **most direct**
 - four plausible options for choice items, or three independently decidable statements for a correct/incorrect matrix
 
+Select the item format for each question:
+
 - For each completed 10-item practice block, generate five single-choice and five multiple-response items.
 - A three-statement correct/incorrect matrix is a multiple-response subtype and counts as one multiple-response item.
 - Choose the less-used format in the current block; on a tie, alternate from the previous format, and reset after item ten.
