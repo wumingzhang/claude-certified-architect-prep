@@ -7,6 +7,7 @@ All notable changes to this project will be documented here.
 - Disclosed that the confidentiality boundary responds to represented provenance rather than authenticating submitted material.
 - Replaced brittle README example assertions with a structural usage-section contract and refreshed the product brief's runtime-coverage pointer.
 - Converted format-mix instructions to bullets and trimmed duplicated runtime guidance from the mode list, grading rubric, and objective-map document control.
+- Added a dedicated rights-contact alias and security policy with a post-publication private-reporting control.
 
 ## 0.1.9 — 2026-08-08
 
