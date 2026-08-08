@@ -5,6 +5,7 @@ All notable changes to this project will be documented here.
 ## 0.1.9 — 2026-08-08
 
 - Added copy-paste usage examples for diagnostics, quizzes, topic learning, focused remediation, correct/incorrect matrices, readiness review, note consolidation, cross-AI handoffs, and stopping.
+- Trimmed the internal product brief to non-duplicating design intent and pointed implementation details at their canonical files.
 
 ## 0.1.8 — 2026-08-08
 
